@@ -41,7 +41,7 @@ async function openGame(){
  try{
   const raw=Uint8Array.from(atob(code.replace(/-/g,'+').replace(/_/g,'/')+'='),c=>c.charCodeAt(0));
   const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
-  const response=await fetch('./game.bin?v=7ef8521c50edaa7f',{credentials:'omit',referrerPolicy:'no-referrer'});
+  const response=await fetch('./game.bin?v=dc7b10be59328638',{credentials:'omit',referrerPolicy:'no-referrer'});
   if(!response.ok)throw Error();
   const bytes=new Uint8Array(await response.arrayBuffer());
   note.textContent='正在開啟試玩專車…';
