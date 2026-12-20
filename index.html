@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#102d49">
-<title>試玩專車</title>
+<title>地下鐵踫著背囊L</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#102d49;color:#fff5da;font:16px/1.6 system-ui,"PingFang HK","Microsoft JhengHei",sans-serif}
 main{display:grid;place-items:center;min-height:100svh;padding:22px}section{width:min(100%,390px)}
@@ -41,7 +41,7 @@ async function openGame(){
  try{
   const raw=Uint8Array.from(atob(code.replace(/-/g,'+').replace(/_/g,'/')+'='),c=>c.charCodeAt(0));
   const key=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
-  const response=await fetch('./game.bin?v=c2bdda44a3876fc1',{credentials:'omit',referrerPolicy:'no-referrer'});
+  const response=await fetch('./game.bin?v=bd0a09142ca06d0c',{credentials:'omit',referrerPolicy:'no-referrer'});
   if(!response.ok)throw Error();
   const bytes=new Uint8Array(await response.arrayBuffer());
   note.textContent='正在開啟試玩專車…';
